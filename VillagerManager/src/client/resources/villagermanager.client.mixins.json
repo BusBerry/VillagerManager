@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.villagermanager.mixin.client",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ScreenAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

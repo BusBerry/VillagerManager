@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "villagermanager",
+	"version": "${version}",
+	"name": "Villager Manager",
+	"description": "Save and manage villagers, track max-level enchanted book trades, view current emerald prices, and find linked workstations.",
+	"authors": [
+		"Jesper Lindqvist"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.villagermanager.VillagerManager"
+		],
+		"client": [
+			"com.villagermanager.VillagerManagerClient"
+		]
+	},
+	"mixins": [
+		"villagermanager.mixins.json",
+		"villagermanager.client.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
